@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Start Exam</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      #userInfo {
+        display: block;
+        margin: 10px auto;
+        padding: 0px;
+        width: 300px;
+      }
+      input {
+        display: block;
+        width: 300px;
+        height: 25px;
+        border-radius: 10px;
+        padding-left: 10px;
+      }
+      select {
+        display: block;
+        margin: 10px auto;
+        height: 25px;
+        margin-top: 20px;
+        margin-left: 200px;
+        border-radius: 5px;
+      }
+      button {
+        margin-top: 100px;
+        width: 150px;
+        height: 40px;
+        border-radius: 15px;
+        font-size: large;
+        font-family:
+          "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+          Arial, sans-serif;
+        font-weight: bold;
+        background-color: rgb(113, 123, 189);
+      }
+    </style>
+    <script src="startModule.js" type="module"></script>
+  </head>
+  <body>
+    <div class="header">
+      <h2>JavaScript Exam System</h2>
+    </div>
+
+    <div class="content">
+      <h2 style="margin-bottom: 70px">Welcome to the Exam</h2>
+      <h4>Please Enter Your name to start the Exam Sys.</h4>
+      <div id="userInfo">
+        <input type="text" id="username" />
+        <select name="type" id="examType">
+          <option value="Multiple Choice" selected>Multiple Choice</option>
+          <option value="TF">True and False</option>
+        </select>
+      </div>
+
+      <button id="startBtn">Start</button>
+    </div>
+  </body>
+</html>

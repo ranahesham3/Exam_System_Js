@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Exam</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+        #timer{
+            text-align: right;
+            height: 20px;
+        }
+
+        .content{
+            text-align: left;
+            
+        }
+        .answers{
+            margin-left: 30px;
+            margin-bottom: 30px;
+        }
+        .answer{
+            display: block;
+        }
+        input{
+            margin-bottom: 10px;
+        }
+        .buttons{
+            margin-top: 100px;
+            text-align: center;
+        }
+        .next{
+            background-color: #7368be;
+            width:130px;
+            height: 30px;
+            margin-left: 30px;
+            border-radius: 15px;
+        }
+        .prev{
+            width:130px;
+            height: 30px;
+            border-radius: 15px;
+
+        }
+    </style>
+<script src="examModule.js" type="module"></script>
+  </head>
+  <body>
+    <div class="header">
+      <h2>JavaScript Exam System</h2>
+    </div>
+
+    <div class="content">
+        <div id="timer">
+            
+        </div>
+      <div id="question"></div>
+      </div>
+    </div>
+    
+  </body>
+</html>

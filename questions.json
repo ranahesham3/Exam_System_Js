@@ -1,0 +1,301 @@
+{
+  "multipleChoiceQuestions": [
+    {
+      "id": 1,
+      "question": "What is the output of: console.log(typeof 42);",
+      "options": ["string", "number", "boolean", "undefined"],
+      "answer": "number",
+      "difficulty": 1
+    },
+    {
+      "id": 2,
+      "question": "Which keyword declares a block-scoped variable that can be reassigned?",
+      "options": ["var", "const", "let", "static"],
+      "answer": "let",
+      "difficulty": 1
+    },
+    {
+      "id": 3,
+      "question": "What is the result of: console.log(5 + '2');",
+      "options": ["7", "52", "NaN", "undefined"],
+      "answer": "52",
+      "difficulty": 1
+    },
+    {
+      "id": 4,
+      "question": "Which array method adds one or more elements to the end of an array?",
+      "options": ["pop()", "shift()", "unshift()", "push()"],
+      "answer": "push()",
+      "difficulty": 1
+    },
+    {
+      "id": 5,
+      "question": "What is the output of: console.log(Boolean(0));",
+      "options": ["true", "false", "0", "null"],
+      "answer": "false",
+      "difficulty": 1
+    },
+    {
+      "id": 6,
+      "question": "What is the main difference between == and === in JavaScript?",
+      "options": [
+        "They are identical",
+        "== compares types only",
+        "=== compares value and type without coercion",
+        "=== converts both values to strings"
+      ],
+      "answer": "=== compares value and type without coercion",
+      "difficulty": 2
+    },
+    {
+      "id": 7,
+      "question": "What is the output of: console.log([1, 2, 3].length);",
+      "options": ["2", "3", "4", "undefined"],
+      "answer": "3",
+      "difficulty": 2
+    },
+    {
+      "id": 8,
+      "question": "Which array method returns a new array containing elements that pass a test?",
+      "options": ["map()", "find()", "filter()", "forEach()"],
+      "answer": "filter()",
+      "difficulty": 2
+    },
+    {
+      "id": 9,
+      "question": "What does the spread operator (...) do when used with an array?",
+      "options": [
+        "Deletes array elements",
+        "Expands array elements into individual elements",
+        "Sorts the array",
+        "Converts the array to a string"
+      ],
+      "answer": "Expands array elements into individual elements",
+      "difficulty": 2
+    },
+    {
+      "id": 10,
+      "question": "What is printed? let x = 10; function test() { let x = 5; } test(); console.log(x);",
+      "options": ["5", "10", "undefined", "ReferenceError"],
+      "answer": "10",
+      "difficulty": 2
+    },
+    {
+      "id": 11,
+      "question": "What is a closure in JavaScript?",
+      "options": [
+        "A function that has no parameters",
+        "A function with access to its outer lexical scope",
+        "A method that closes the browser",
+        "A loop inside a function"
+      ],
+      "answer": "A function with access to its outer lexical scope",
+      "difficulty": 3
+    },
+    {
+      "id": 12,
+      "question": "What is the output of: console.log([1, 2, 3].map(n => n * 2));",
+      "options": ["[1, 2, 3]", "[2, 4, 6]", "[2, 3, 4]", "6"],
+      "answer": "[2, 4, 6]",
+      "difficulty": 3
+    },
+    {
+      "id": 13,
+      "question": "What does Promise.all() do?",
+      "options": [
+        "Runs only the first promise",
+        "Waits for all promises to fulfill, then returns their results",
+        "Converts promises into callbacks",
+        "Waits only for the slowest rejected promise"
+      ],
+      "answer": "Waits for all promises to fulfill, then returns their results",
+      "difficulty": 3
+    },
+    {
+      "id": 14,
+      "question": "What is printed? const user = { name: 'Mona' }; const copy = user; copy.name = 'Sara'; console.log(user.name);",
+      "options": ["Mona", "Sara", "undefined", "TypeError"],
+      "answer": "Sara",
+      "difficulty": 3
+    },
+    {
+      "id": 15,
+      "question": "What is the difference between a shallow copy and a deep copy?",
+      "options": [
+        "There is no difference",
+        "A shallow copy duplicates nested objects; a deep copy does not",
+        "A shallow copy shares nested references; a deep copy duplicates nested data",
+        "A deep copy copies only top-level properties"
+      ],
+      "answer": "A shallow copy shares nested references; a deep copy duplicates nested data",
+      "difficulty": 3
+    },
+    {
+      "id": 16,
+      "question": "What is the output of: console.log(typeof null);",
+      "options": ["null", "undefined", "object", "boolean"],
+      "answer": "object",
+      "difficulty": 4
+    },
+    {
+      "id": 17,
+      "question": "What is the output? console.log('A'); setTimeout(() => console.log('B'), 0); Promise.resolve().then(() => console.log('C')); console.log('D');",
+      "options": ["A, B, C, D", "A, C, D, B", "A, D, C, B", "D, A, C, B"],
+      "answer": "A, D, C, B",
+      "difficulty": 4
+    },
+    {
+      "id": 18,
+      "question": "What does this function return? async function getValue() { return 7; }",
+      "options": [
+        "The number 7 directly",
+        "A Promise fulfilled with 7",
+        "undefined",
+        "A callback function"
+      ],
+      "answer": "A Promise fulfilled with 7",
+      "difficulty": 4
+    },
+    {
+      "id": 19,
+      "question": "What happens here in an ES module or strict mode? const obj = { value: 3, getValue() { return this.value; } }; const fn = obj.getValue; console.log(fn());",
+      "options": [
+        "It prints 3",
+        "It prints undefined",
+        "It throws a TypeError because this is undefined",
+        "It prints null"
+      ],
+      "answer": "It throws a TypeError because this is undefined",
+      "difficulty": 5
+    },
+    {
+      "id": 20,
+      "question": "What is the output of: console.log(0.1 + 0.2 === 0.3);",
+      "options": ["true", "false", "NaN", "TypeError"],
+      "answer": "false",
+      "difficulty": 5
+    }
+  ],
+  "trueFalseQuestions": [
+    {
+      "id": 1,
+      "question": "The typeof operator returns 'number' when used with the value 42.",
+      "answer": true,
+      "difficulty": 1
+    },
+    {
+      "id": 2,
+      "question": "The let keyword declares a block-scoped variable that cannot be reassigned.",
+      "answer": false,
+      "difficulty": 1
+    },
+    {
+      "id": 3,
+      "question": "The expression 5 + '2' evaluates to the number 7.",
+      "answer": false,
+      "difficulty": 1
+    },
+    {
+      "id": 4,
+      "question": "The push() method adds one or more elements to the end of an array.",
+      "answer": true,
+      "difficulty": 1
+    },
+    {
+      "id": 5,
+      "question": "Boolean(0) returns true in JavaScript.",
+      "answer": false,
+      "difficulty": 1
+    },
+    {
+      "id": 6,
+      "question": "The === operator compares both value and type without performing type coercion.",
+      "answer": true,
+      "difficulty": 2
+    },
+    {
+      "id": 7,
+      "question": "The length property of the array [1, 2, 3] returns 2.",
+      "answer": false,
+      "difficulty": 2
+    },
+    {
+      "id": 8,
+      "question": "The filter() method returns a new array containing elements that pass a specified test.",
+      "answer": true,
+      "difficulty": 2
+    },
+    {
+      "id": 9,
+      "question": "The spread operator (...) can expand array elements into individual elements.",
+      "answer": true,
+      "difficulty": 2
+    },
+    {
+      "id": 10,
+      "question": "In the following code, console.log(x) prints 5:\n\nlet x = 10;\nfunction test() {\n  let x = 5;\n}\ntest();\nconsole.log(x);",
+      "answer": false,
+      "difficulty": 2
+    },
+    {
+      "id": 11,
+      "question": "A closure is a function that has access to variables from its outer lexical scope.",
+      "answer": true,
+      "difficulty": 3
+    },
+    {
+      "id": 12,
+      "question": "The expression [1, 2, 3].map(n => n * 2) returns [1, 2, 3].",
+      "answer": false,
+      "difficulty": 3
+    },
+    {
+      "id": 13,
+      "question": "Promise.all() fulfills when all input promises fulfill and returns their results in an array.",
+      "answer": true,
+      "difficulty": 3
+    },
+    {
+      "id": 14,
+      "question": "If copy = user, modifying copy.name will not affect user.name because objects are copied by value.",
+      "answer": false,
+      "difficulty": 3
+    },
+    {
+      "id": 15,
+      "question": "A shallow copy shares references to nested objects, while a deep copy duplicates nested data.",
+      "answer": true,
+      "difficulty": 3
+    },
+    {
+      "id": 16,
+      "question": "The typeof operator returns 'null' when used with null.",
+      "answer": false,
+      "difficulty": 4
+    },
+    {
+      "id": 17,
+      "question": "In the following code, the output order is A, D, C, B:\n\nconsole.log('A');\nsetTimeout(() => console.log('B'), 0);\nPromise.resolve().then(() => console.log('C'));\nconsole.log('D');",
+      "answer": true,
+      "difficulty": 4
+    },
+    {
+      "id": 18,
+      "question": "An async function always returns a Promise, even when it returns a regular value.",
+      "answer": true,
+      "difficulty": 4
+    },
+    {
+      "id": 19,
+      "question": "In strict mode, calling an extracted object method that uses this.value will still access the original object's value.",
+      "answer": false,
+      "difficulty": 5
+    },
+    {
+      "id": 20,
+      "question": "The expression 0.1 + 0.2 === 0.3 evaluates to true in JavaScript.",
+      "answer": false,
+      "difficulty": 5
+    }
+  ]
+}
